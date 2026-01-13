@@ -1,0 +1,22 @@
+[
+  { "code": "BBCA", "name": "Bank Central Asia Tbk", "sector": "Finance", "lastPrice": 9200, "change": 1.25, "volume": "120M" },
+  { "code": "BBRI", "name": "Bank Rakyat Indonesia (Persero) Tbk", "sector": "Finance", "lastPrice": 4350, "change": -0.5, "volume": "250M" },
+  { "code": "BMRI", "name": "Bank Mandiri (Persero) Tbk", "sector": "Finance", "lastPrice": 5800, "change": 0.00, "volume": "80M" },
+  { "code": "BBNI", "name": "Bank Negara Indonesia (Persero) Tbk", "sector": "Finance", "lastPrice": 5200, "change": 0.75, "volume": "45M" },
+  { "code": "TLKM", "name": "Telkom Indonesia (Persero) Tbk", "sector": "Infrastructure", "lastPrice": 3950, "change": -1.10, "volume": "90M" },
+  { "code": "ASII", "name": "Astra International Tbk", "sector": "Consumer Discretionary", "lastPrice": 5100, "change": 2.10, "volume": "60M" },
+  { "code": "UNVR", "name": "Unilever Indonesia Tbk", "sector": "Consumer Staples", "lastPrice": 3200, "change": -0.25, "volume": "15M" },
+  { "code": "ICBP", "name": "Indofood CBP Sukses Makmur Tbk", "sector": "Consumer Staples", "lastPrice": 10500, "change": 0.50, "volume": "10M" },
+  { "code": "GOTO", "name": "GoTo Gojek Tokopedia Tbk", "sector": "Technology", "lastPrice": 88, "change": -2.22, "volume": "1.2B" },
+  { "code": "ANTM", "name": "Aneka Tambang Tbk", "sector": "Basic Materials", "lastPrice": 1600, "change": 3.50, "volume": "110M" },
+  { "code": "ADRO", "name": "Adaro Energy Indonesia Tbk", "sector": "Energy", "lastPrice": 2450, "change": -1.50, "volume": "75M" },
+  { "code": "PTBA", "name": "Bukit Asam Tbk", "sector": "Energy", "lastPrice": 2600, "change": -0.80, "volume": "30M" },
+  { "code": "PGAS", "name": "Perusahaan Gas Negara Tbk", "sector": "Energy", "lastPrice": 1150, "change": 1.10, "volume": "40M" },
+  { "code": "KLBF", "name": "Kalbe Farma Tbk", "sector": "Health Care", "lastPrice": 1450, "change": 0.20, "volume": "20M" },
+  { "code": "CPIN", "name": "Charoen Pokphand Indonesia Tbk", "sector": "Consumer Staples", "lastPrice": 4800, "change": -0.40, "volume": "8M" },
+  { "code": "INDF", "name": "Indofood Sukses Makmur Tbk", "sector": "Consumer Staples", "lastPrice": 6200, "change": 0.10, "volume": "12M" },
+  { "code": "AMRT", "name": "Sumber Alfaria Trijaya Tbk", "sector": "Consumer Staples", "lastPrice": 2800, "change": 0.90, "volume": "25M" },
+  { "code": "UNTR", "name": "United Tractors Tbk", "sector": "Industrials", "lastPrice": 23500, "change": 1.50, "volume": "5M" },
+  { "code": "MDKA", "name": "Merdeka Copper Gold Tbk", "sector": "Basic Materials", "lastPrice": 2500, "change": -1.25, "volume": "50M" },
+  { "code": "INKP", "name": "Indah Kiat Pulp & Paper Tbk", "sector": "Basic Materials", "lastPrice": 8200, "change": 0.60, "volume": "14M" }
+]

@@ -1,0 +1,56 @@
+{
+    "BBCA": {
+        "fundamental": {
+            "peRatio": 22.5,
+            "pbvRatio": 4.8,
+            "roe": 19.2,
+            "dividendYield": 1.5,
+            "marketCap": "1,134.12 T",
+            "eps": 410
+        },
+        "technical": {
+            "rsi": 58,
+            "macd": "Bullish crossover",
+            "ma50": 9100,
+            "ma200": 8800,
+            "pivotPoint": 9250,
+            "signal": "BUY"
+        }
+    },
+    "BBRI": {
+        "fundamental": {
+            "peRatio": 12.8,
+            "pbvRatio": 2.2,
+            "roe": 18.5,
+            "dividendYield": 4.2,
+            "marketCap": "651.25 T",
+            "eps": 340
+        },
+        "technical": {
+            "rsi": 42,
+            "macd": "Bearish trend",
+            "ma50": 4500,
+            "ma200": 4700,
+            "pivotPoint": 4400,
+            "signal": "HOLD"
+        }
+    },
+    "GOTO": {
+        "fundamental": {
+            "peRatio": -5.4,
+            "pbvRatio": 0.8,
+            "roe": -12.5,
+            "dividendYield": 0,
+            "marketCap": "105.4 T",
+            "eps": -15
+        },
+        "technical": {
+            "rsi": 32,
+            "macd": "Converging",
+            "ma50": 95,
+            "ma200": 110,
+            "pivotPoint": 90,
+            "signal": "STRONG BUY (Oversold)"
+        }
+    }
+}
